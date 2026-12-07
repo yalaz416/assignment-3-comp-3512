@@ -10,19 +10,15 @@ Using Render's free hosting.
 | URL | Description |
 | --- | --- |
 |https://assignment-3-comp-3512.onrender.com/api/paintings|Returns all painting data.|
-|https://assignment-3-comp-3512.onrender.com/api/painting/433|Returns painting with an ID of "433"|
-|https://assignment-3-comp-3512.onrender.com/api/painting/sdfds|Returns painting with an ID of "sdfds"|
-|https://assignment-3-comp-3512.onrender.com/api/painting/43374534856|Returns painting with an ID of "43374534856"|
-|https://assignment-3-comp-3512.onrender.com/api/painting/gallery/7|Returns all paintings with the galleryID of "7"|
-|https://assignment-3-comp-3512.onrender.com/api/painting/gallery/43374534856|Returns all paintings with the galleryID of "43374534856"|
-
-https://assignment-3-comp-3512.onrender.com/api/painting/artist/106
-
-https://assignment-3-comp-3512.onrender.com/api/painting/artist/43374534856
-
-https://assignment-3-comp-3512.onrender.com/api/painting/year/1850/1900
-
-https://assignment-3-comp-3512.onrender.com/api/painting/year/1900/1850
+|https://assignment-3-comp-3512.onrender.com/api/painting/433|Returns painting with an ID of 433|
+|https://assignment-3-comp-3512.onrender.com/api/painting/sdfds|Returns an error message|
+|https://assignment-3-comp-3512.onrender.com/api/painting/43374534856|Returns an error message|
+|https://assignment-3-comp-3512.onrender.com/api/painting/gallery/7|Returns all paintings with the galleryID of 7|
+|https://assignment-3-comp-3512.onrender.com/api/painting/gallery/43374534856|Returns an error message because no gallery with this ID exist.|
+|https://assignment-3-comp-3512.onrender.com/api/painting/artist/106|Returns all paintings with the artistID of 106|
+|https://assignment-3-comp-3512.onrender.com/api/painting/artist/43374534856|Returns an error message because no artists with this ID exist.|
+|https://assignment-3-comp-3512.onrender.com/api/painting/year/1850/1900|Returns all paintings between the minimum year of 1850 and maximum year of 1900|
+|https://assignment-3-comp-3512.onrender.com/api/painting/year/1900/1850|Returns an error message because minimum year is greater than maximum year|
 
 https://assignment-3-comp-3512.onrender.com/api/painting/year/2200/2400
 
