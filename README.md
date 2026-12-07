@@ -1,4 +1,9 @@
 # COMP 3512 - Example API Requests
+**Yusa Al-Azzawi <br> 201753416** <br>
+
+**API URL:** https://assignment-3-comp-3512.onrender.com
+
+Using Render's free hosting. 
 
 ## Paintings
 https://assignment-3-comp-3512.onrender.com/api/paintings
@@ -35,7 +40,7 @@ https://assignment-3-comp-3512.onrender.com/api/artists/Netherlands
 
 https://assignment-3-comp-3512.onrender.com/api/artists/sdfjjsdf
 
-**Note**: The next three test URLs do not work as intended, because the API routes for **/api/artists/year/min/max/country** are formatted differently than the test links provided, where country comes before minimum and maximum year.
+**IMPORTANT NOTE**: The next three test URLs do not work as intended, because the API routes for **/api/artists/year/min/max/country** **are formatted differently than the test links provided**, where country comes **before** minimum and maximum year.
 
 **Format Provided:**
 <figure>
@@ -49,6 +54,10 @@ https://assignment-3-comp-3512.onrender.com/api/artists/year/dsfdskj/1800/1900
 
 https://assignment-3-comp-3512.onrender.com/api/artists/year/France/1900/1700
 
+These links will not work, because **country** comes before **min/max.**
+
+<hr>
+
 ### Corrected Test URLs:
 
 https://assignment-3-comp-3512.onrender.com/api/artists/year/1800/1900/France
@@ -56,6 +65,8 @@ https://assignment-3-comp-3512.onrender.com/api/artists/year/1800/1900/France
 https://assignment-3-comp-3512.onrender.com/api/artists/year/1800/1900/dsfdskj
 
 https://assignment-3-comp-3512.onrender.com/api/artists/year/1900/1700/France
+
+These will, because **country** comes after **min/max.**
 
 ## Galleries
 
