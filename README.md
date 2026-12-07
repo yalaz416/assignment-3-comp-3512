@@ -49,7 +49,7 @@ These links will not work, because **country** comes before **min/max.**
 <hr>
 
 ### Corrected Test URLs:
-| API Request URl | Description |
+| API Request URL | Description |
 | --- | --- |
 |https://assignment-3-comp-3512.onrender.com/api/artists/year/1800/1900/France|Returns all artists from France born between the years of 1800-1900.|
 |https://assignment-3-comp-3512.onrender.com/api/artists/year/1800/1900/dsfdskj|Returns an error message, because no artists born between the years of 1800-1900 are from "dsfdskj".|
