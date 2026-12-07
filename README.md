@@ -6,6 +6,9 @@
 Using Render's free hosting. 
 
 ## Paintings
+
+| URL | Description |
+| --- | --- |
 https://assignment-3-comp-3512.onrender.com/api/paintings
 
 https://assignment-3-comp-3512.onrender.com/api/painting/433
