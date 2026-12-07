@@ -9,17 +9,12 @@ Using Render's free hosting.
 
 | URL | Description |
 | --- | --- |
-https://assignment-3-comp-3512.onrender.com/api/paintings
-
-https://assignment-3-comp-3512.onrender.com/api/painting/433
-
-https://assignment-3-comp-3512.onrender.com/api/painting/sdfds
-
-https://assignment-3-comp-3512.onrender.com/api/painting/43374534856
-
-https://assignment-3-comp-3512.onrender.com/api/painting/gallery/7
-
-https://assignment-3-comp-3512.onrender.com/api/painting/gallery/43374534856
+|https://assignment-3-comp-3512.onrender.com/api/paintings|Returns all painting data.|
+|https://assignment-3-comp-3512.onrender.com/api/painting/433|Returns painting with an ID of "433"|
+|https://assignment-3-comp-3512.onrender.com/api/painting/sdfds|Returns painting with an ID of "sdfds"|
+|https://assignment-3-comp-3512.onrender.com/api/painting/43374534856|Returns painting with an ID of "43374534856"|
+|https://assignment-3-comp-3512.onrender.com/api/painting/gallery/7|Returns all paintings with the galleryID of "7"|
+|https://assignment-3-comp-3512.onrender.com/api/painting/gallery/43374534856|Returns all paintings with the galleryID of "43374534856"|
 
 https://assignment-3-comp-3512.onrender.com/api/painting/artist/106
 
